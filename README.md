@@ -1,91 +1,77 @@
-# 👋 Hi, I'm Souhail Bouazza
+# 🏄‍♂️ Souhail Bouazza
 
-### Full-Stack Developer | Mobile Developer | Digital Craftsman
+**`Digital Craftsman · Front-End · Full-Stack · Mobile`**
 
-I build modern web and mobile applications with a focus on clean architecture, intuitive user experiences, and maintainable code.
+I build responsive, high-performance web and mobile experiences with React, Next.js and Node.js, and I’m ready to bring that to your team.
 
-I enjoy turning ideas into practical digital products, exploring new technologies, and solving real-world problems through software development.
-
-- 💻 Interested in Full-Stack & Mobile Development
-- 🚀 Building practical web and mobile applications
-- 🧠 Continuously learning and improving my engineering skills
-- 🛠️ Passionate about clean code, software architecture, and UI/UX
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white)](https://shadow-portfolio-blue.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/souhail-bouazza-4a71042a7/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/Shadow_Knight_3)
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/users/MasterSouhail)
 
 ---
 
-## 🧰 Tech Stack & Tools
+## 🧰 Languages and Tools
 
-### Frontend Development
+**Front-End**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,materialui](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,sass,materialui)" />
-\</p>
+<p>
+  <img alt="HTML5" title="HTML5" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />&nbsp;
+  <img alt="CSS3" title="CSS3" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />&nbsp;
+  <img alt="JavaScript" title="JavaScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;
+  <img alt="TypeScript" title="TypeScript" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />&nbsp;
+  <img alt="React" title="React" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/white" />
+    <img alt="Next.js" title="Next.js" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" />
+  </picture>&nbsp;
+  <img alt="Tailwind CSS" title="Tailwind CSS" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" />&nbsp;
+  <img alt="Sass" title="Sass" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" />&nbsp;
+  <img alt="Material UI" title="Material UI" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" />
+</p>
 
-### Backend Development
+**Back-End**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb](https://skillicons.dev/icons?i=nodejs,express,mongodb)" />
-\</p>
+<p>
+  <img alt="Node.js" title="Node.js" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/white" />
+    <img alt="Express" title="Express" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" />
+  </picture>&nbsp;
+  <img alt="Mongoose" title="Mongoose" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongoose/mongoose-original.svg" />
+</p>
 
-### Mobile Development
+**Tools**
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />
-\</p>
+<p>
+  <img alt="Git" title="Git" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
+    <img alt="GitHub" title="GitHub" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
+  </picture>&nbsp;
+  <img alt="Bash" title="Bash" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" />&nbsp;
+  <img alt="VS Code" title="VS Code" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+</p>
 
-### UI, Authentication & Libraries
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white](https://img.shields.io/badge/Shadcn%2Fui-000000?style=for-the-badge\&logo=shadcnui\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge&logo=clerk&logoColor=white](https://img.shields.io/badge/Clerk-6C47FF?style=for-the-badge\&logo=clerk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge\&logo=pwa\&logoColor=white)" />
-\</p>
-
-### Development Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,bash,figma](https://skillicons.dev/icons?i=git,github,vscode,bash,figma)" />
-\</p>
-
----
-
-## 🌐 Connect With Me
-
-\<p>
-&#x20; \<a href="[https://shadow-portfolio-blue.vercel.app/](https://shadow-portfolio-blue.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=About.me\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/souhail-bouazza-4a71042a7/](https://www.linkedin.com/in/souhail-bouazza-4a71042a7/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://twitter.com/Shadow_Knight_3](https://twitter.com/Shadow_Knight_3)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.codewars.com/users/MasterSouhail](https://www.codewars.com/users/MasterSouhail)">
-&#x20;   \<img src="[https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge\&logo=codewars\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+**Also working with:** Expo · Framer Motion · shadcn/ui · Clerk · PWA
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=SouhailM07&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SouhailM07\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SouhailM07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SouhailM07\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="165" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=SouhailM07&show_icons=true&theme=blue-green" />
+  <img height="165" alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SouhailM07&layout=compact&theme=blue-green" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=SouhailM07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=SouhailM07\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=SouhailM07&theme=blue-green&border_radius=4.5" />
+</p>
 
----
+## ⚔️ Codewars
 
-## 🏆 GitHub Achievements
-
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=SouhailM07&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=SouhailM07\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<i>Building, learning, and improving — one project at a time.\</i>
-\</p>
+<p align="center">
+  <a href="https://www.codewars.com/users/MasterSouhail">
+    <img alt="Codewars rank" src="https://www.codewars.com/users/MasterSouhail/badges/large" />
+  </a>
+</p>
